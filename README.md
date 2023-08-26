@@ -6,8 +6,8 @@ Incredibly basic `bash` completion for Perl's [carton](https://github.com/perl-c
 
 ## Usage
 
-```
-$ carton <tab>
+```bash
+carton <tab>
 bundle exec     help     install
 ```
 
@@ -15,15 +15,15 @@ See [carton](https://github.com/perl-carton/carton) for more information on the 
 
 `install` offers additional completions.
 
-```
-$ carton install <tab>
+```bash
+carton install <tab>
 --cached      --deployment
 ```
 
 ## Download
 
 ```bash
-$ curl https://raw.githubusercontent.com/jonasbn/bash_completion_carton/master/carton > carton
+curl https://raw.githubusercontent.com/jonasbn/bash_completion_carton/master/carton > carton
 ```
 
 ## Installation
@@ -47,13 +47,13 @@ Ref: [ServerFault.com: _Standard place for user defined bash_completion.d script
 Create a directiory for your completions:
 
 ```bash
-$ mkdir ~/.bash_completion.d
+mkdir ~/.bash_completion.d
 ```
 
 Copy your completions into the newly created directory:
 
 ```bash
-$ cp carton ~/.bash_completion.d/
+cp carton ~/.bash_completion.d/
 ```
 
 Start a new shell and you should be good to go.
@@ -63,7 +63,7 @@ Start a new shell and you should be good to go.
 Based on [an introduction](https://debian-administration.org/article/316/An_introduction_to_bash_completion_part_1) to `bash` completions on Debian.
 
 ```bash
-$ sudo cp carton /etc/bash_completion.d/
+sudo cp carton /etc/bash_completion.d/
 ```
 
 ### System-wide example from OSX
@@ -72,28 +72,28 @@ This assumes you are using **Homebrew**
 
 Do note that paths vary based on whether you are using `bash` 3 or 4
 
-#### `bash` 3 (Formula: `bash-completions`):
+#### `bash` 3 (Formula: `bash-completions`)
 
 ```bash
-$ cp carton /usr/local/etc/bash_completion.d/
+cp carton /usr/local/etc/bash_completion.d/
 ```
 
 And to activate right away:
 
 ```bash
-$ source  /usr/local/etc/bash_completion.d/carton
+source  /usr/local/etc/bash_completion.d/carton
 ```
 
 #### `bash` 4 (Formula: `bash-completions2`)
 
 ```bash
-$ cp carton /usr/local/share/bash-completion/completions/
+cp carton /usr/local/share/bash-completion/completions/
 ```
 
 And to activate right away:
 
 ```bash
-$ source /usr/local/share/bash-completion/completions/carton
+source /usr/local/share/bash-completion/completions/carton
 ```
 
 ## Motivation
