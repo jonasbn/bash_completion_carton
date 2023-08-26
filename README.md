@@ -20,6 +20,15 @@ carton install <tab>
 --cached      --deployment
 ```
 
+Additional support for `carton exec` is also available.
+
+```bash
+
+```bash
+carton exec <tab>
+...
+```
+
 ## Download
 
 ```bash
@@ -111,6 +120,10 @@ Good two-part article, "An Introduction to Bash Completion": [Part 1](https://de
 Please note that this experimental implementation has only been tested with `bash` version 3.
 
 The most comprehensive collection of `bash` completions I have come across is [the one](https://github.com/scop/bash-completion) from the **Debian Linux distribution**. It is also the one offered for OSX via **Homebrew**.
+
+## Acknowledgements
+
+- Extension with support for `carton exec` was contributed by [Stefan Adams](https://github.com/s1037989)
 
 ## License
 
